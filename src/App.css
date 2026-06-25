@@ -1,0 +1,24 @@
+@font-face {
+    font-family: IRANSansWeb;
+    src: url("./Fonts/IRANSansWeb.ttf");
+}
+
+@font-face {
+    font-family: IRANSansWeb-Bold;
+    src: url("./Fonts/IRANSansWeb_Bold.ttf");
+}
+
+@font-face {
+    font-family: IRANSansWeb-Light;
+    src: url("./Fonts/IRANSansWeb_Light.ttf");
+}
+
+@font-face {
+    font-family: IRANSansWeb-Medium;
+    src: url("./Fonts/IRANSansWeb_Medium.ttf");
+}
+
+@font-face {
+    font-family: IRANSansWeb-UltraLight;
+    src: url("./Fonts/IRANSansWeb_UltraLight.ttf");
+}

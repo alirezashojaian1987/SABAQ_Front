@@ -1,0 +1,124 @@
+.sidebar{
+    width:260px;
+    height:100vh;
+    background: #fff;
+    border-left: 1px solid #e5e7eb;
+    box-shadow: -4px 0 10px rgba(0,0,0,0.05);
+    padding:24px;
+    display: flex;
+    flex-direction: column;
+
+    .header_section{
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 20px;
+        padding-right:25px;
+        gap:12px;
+
+        .user_info{
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            text-align: right;
+            gap:4px;
+
+            .user_name{
+                font-weight: 600;
+                margin:0;
+                color:#333;
+                line-height: 1.2;
+            }
+
+            .phone_number{
+                color:#929292;
+                font-weight: 500;
+                font-size: 12px;
+                line-height: 1.2;
+            }
+        }
+
+    }
+
+    .actions{
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+            margin-left: 15px;            
+            gap:10px;
+            cursor: pointer;
+            color:#4b5563;
+            font-size: 20px;
+            transition: color 0.3s ease;
+            .settings_icon{
+                &:hover{
+                    color:#004ef7;
+                }
+            }
+
+            .logout_icon{
+                &:hover{
+                    color:red;
+                }
+            }
+        }
+
+    .line{
+        margin:20px 0;
+        height:1px;
+        background: #e5e7eb;
+    }
+
+    .navigation_links{
+        display: flex;
+        flex-direction: column;
+        gap:8px;
+
+        a{
+            position: relative;
+            padding: 12px 14px;
+            padding:12px;
+            font-weight: 500;
+            border-radius: 10px;
+            text-decoration: none;
+            color:#374151;
+            transition:all 0.3s ease-in;
+            display: flex;
+            align-items: center;
+
+            background: linear-gradient(to left, #ececec 100%, transparent 100%);
+            background-size: 0% 100%;
+            background-repeat: no-repeat;
+            background-position: right;
+
+            &:hover{
+                background-size:100% 100%;
+            }
+
+            &.activeLink{
+                color:#1566C6;
+                font-weight: 600;
+
+                &::after{
+                    content:"";
+                    position:absolute;
+                    right:0;
+                    top:50%;
+                    transform: translateY(-50%);
+                    bottom:10%;
+                    width:2px;
+                    height:20px;
+                    background: #1566C6;
+                }
+            }
+            .icon_wrapper{
+                display: flex;
+                gap:5px;
+            }
+            .nav_icon{
+                font-size: 20px;
+                margin-left: 8px;
+            }
+        }
+    }
+}

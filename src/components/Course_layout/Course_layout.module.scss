@@ -1,0 +1,11 @@
+.course_layout{
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+
+    .course_content{
+        flex:1;
+        padding:20px;
+        background:#f5f7fb;
+    }
+}
