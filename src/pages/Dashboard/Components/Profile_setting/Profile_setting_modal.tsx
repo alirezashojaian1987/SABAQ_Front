@@ -28,10 +28,9 @@ export default function Profile_settings_modal({isOpen,onClose}:Props){
 
                 <form className={styles.profile_setting_form}>
                     <div className={styles.input_group}>
-                        <label htmlFor="">نام کامل</label>
                         <div className={styles.input_wrapper}>
                             <FiUser/>
-                            <input type="text" placeholder="نام کامل"/>
+                            <input type="text" placeholder="نام "/>
                         </div>
                     </div>
                     

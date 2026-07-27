@@ -1,7 +1,7 @@
 import { NavLink } from "react-router-dom";
 import styles from "./Sidebar.module.scss";
-import { useAuth } from "../../Context/AuthContext";
-import type { Role } from "../../types/user";
+import { useAuth } from "../../../../Context/AuthContext";
+import type { Role } from "../../../../types/user";
 
 import { IoIosSettings } from "react-icons/io";
 import { BiLogOut } from "react-icons/bi";
@@ -11,6 +11,11 @@ import { BiHomeAlt2 } from "react-icons/bi";
 import { FaChildren } from "react-icons/fa6";
 import { BiReceipt } from "react-icons/bi";
 import { TbSchool } from "react-icons/tb";
+
+import { MdOutlineAdminPanelSettings } from "react-icons/md";
+import { GoBook } from "react-icons/go";
+import { MdOutlineShield } from "react-icons/md";
+import { FaUserFriends } from "react-icons/fa";
 
 import { useState } from "react";
 import Profile_setting_modal from "../Profile_setting/Profile_setting_modal";
@@ -27,35 +32,50 @@ export default function Sidebar(){
     const base_links:LinkItem[]=[
         {
             title:"خانه",
-            path:"/dashboard",
+            path:"/",
             icon:<BiHomeAlt2 className={styles.nav_icon}/>
         },
     ]
 
     const teacher_links:LinkItem[]=[
-        {title:"دوره ها", path:"/courses"},
+        {title:"درس ها", path:"/courses"},
         {title:"درباره ما", path:"/about_us"},
     ];
 
     const parent_links:LinkItem[]=[
-        {title:"فرزند های من", path:"/dashboard/children", icon:<FaChildren className={styles.nav_icon}/>},
-        {title:"تراکنش ها", path:"/dashboard/transactions", icon:<BiReceipt className={styles.nav_icon}/>},
-        {title:"دوره های خریداری شده", path:"/dashboard/purchased_courses",icon:<TbSchool className={styles.nav_icon}/>},
+        {title:"خانه", path:"/parent/dashboard", icon:<BiHomeAlt2 className={styles.nav_icon}/>},
+        {title:"فرزند/فرزندان من", path:"/parent/dashboard/children", icon:<FaChildren className={styles.nav_icon}/>},
+        {title:"سوابق مالی", path:"/parent/dashboard/transactions", icon:<BiReceipt className={styles.nav_icon}/>},
     ];
 
     const child_links:LinkItem[]=[
-        {title:"دوره ها", path:"/courses"},
-        {title:"درباره ما", path:"/about_us"},
+        {
+            title:"درس های خریداری شده",
+            path:"/child/dashboard",
+            icon:<TbSchool className={styles.nav_icon}/>
+        },
     ];
+
+    const admin_links:LinkItem[]=[
+        {title:"خانه", path:"/admin/dashboard", icon:<BiHomeAlt2 className={styles.nav_icon}/>,},
+        {title:"پنل ادمین سایت", path:"/admin/dashboard/admin_panel", icon:<MdOutlineAdminPanelSettings className={styles.nav_icon}/>,},
+        {title:"درس های تعریف شده", path:"/admin/dashboard/courses_list", icon:<GoBook className={styles.nav_icon}/>,},
+        {title:"اساتید", path:"/admin/dashboard/teachers_list", icon:<TbSchool className={styles.nav_icon}/>,},
+        {title:"کودکان", path:"/admin/dashboard/children_list", icon:<FaChildren className={styles.nav_icon}/>,},
+        {title:"والدین", path:"/admin/dashboard/parents_list", icon:<FaUserFriends className={styles.nav_icon}/>,},
+        {title:"ادمین ها", path:"/admin/dashboard/admins_list", icon:<MdOutlineShield className={styles.nav_icon}/>,},
+    ]
 
     const getLinksByRole=(role:Role):LinkItem[]=>{
         switch(role){
             case "teacher":
-                return [...base_links,...teacher_links];
+                return [...teacher_links];
             case "child":
-                return [...base_links,...child_links];
+                return [...child_links];
             case "parent":
-                return [...base_links,...parent_links];
+                return [...parent_links];
+            case "admin":
+                return [...admin_links];
             default:
                 return base_links;
         }

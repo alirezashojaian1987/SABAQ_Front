@@ -1,64 +1,107 @@
 import styles from "./Course_card.module.scss";
-import {toastComp} from "../toast/toast-comp";
+import { IoTimeOutline, IoPeopleOutline, IoStar, IoPersonOutline } from "react-icons/io5";
+import type { Course } from "../../pages/Courses/types/Course.type";
 
-type Card_props = {
-    img_src: string;
-    title: string;
-    teacher: string;
-    time: string;
-    old_cost: string;
-    new_cost: string;
-    offer: string;
-    page: string;
-}
+type Card_props=Course;
 
-export default function Course_card({img_src, title, teacher, time, old_cost, new_cost, offer, page}: Card_props) {
+export default function Course_card({
+        id,
+        img_src, 
+        title,
+        description,
+        teacher,
+        student_count,
+        time,
+        course_cost,
+        discount,
+        rate,
+    }:Card_props){
+
+    const formatPrice=(price?:number)=>{
+        if(price===undefined) return "";
+        return price.toLocaleString("fa-IR");
+    };
+
+    const calc_discount=()=>{
+        if(course_cost===undefined) return undefined;
+        if(!discount) return course_cost;
+        return Math.round(course_cost*(1-discount/100));
+    }
+
     return (
-        <>
-            <div className={styles.course_card_info} onClick={() => {
-                toastComp.info("ما به صفحه ی محصول منتقل شدیم.")
-            }}>
-                <div className={styles.course_img}>
-                    <img src={img_src}/>
-                </div>
+        <div className={styles.course_card_info} onClick={()=>{console.log(id);}}>
+            <div className={styles.course_img}>
+                <img src={img_src} alt="course_pic"/>
+            </div>
 
-                <div className="w-full flex flex-col justify-between items-center h-[120px]">
-                    <div className="w-full flex justify-start items-center gap-1 h-[50px]">
-                        <h4>{title}</h4>
+            <div className={styles.content}>
+                <h4>{title}</h4>
+
+                <p className={styles.description}>
+                    {description}
+                </p>
+
+                <div className={styles.meta}>
+                    <div className={styles.item}>
+                        <IoPersonOutline/>
+                        <span>{teacher}</span>
                     </div>
 
-                    <div className="w-full flex flex-col justify-start items-center gap-1">
-                        <div className="w-full flex justify-start items-center gap-1">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5}
-                                 stroke="currentColor" className="size-6" width={20} height={20} color="#555">
-                                <path strokeLinecap="round" strokeLinejoin="round"
-                                      d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/>
-                            </svg>
-                            <p>{teacher}</p>
-                        </div>
-                        <div className="w-full flex justify-start items-center gap-1">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5}
-                                 stroke="currentColor" className="size-6" width={20} height={20} color="#555">
-                                <path strokeLinecap="round" strokeLinejoin="round"
-                                      d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/>
-                            </svg>
-                            <p>{time}</p>
-                        </div>
+                    <div className={styles.item}>
+                        <IoTimeOutline/>
+                        <span>{time}</span>
                     </div>
                 </div>
 
-                <div className={styles.line}></div>
-
-                <div className="w-full flex flex-row justify-between items-center pt-2">
-                    <div className="flex gap-2 justify-center items-center">
-                        <span className={styles.befor}>{old_cost}</span>
-                        <span className={styles.after}>{new_cost}</span>
+                <div className={styles.bottom_info}>
+                    <div className={styles.rate}>
+                        <IoStar/>
+                        <span>{rate ?? "-"}</span>
                     </div>
-                    <div className={styles.offer}>
-                        <span>{offer}</span>
+
+                    <div className={styles.students}>
+                        <IoPeopleOutline/>
+                        <span>{student_count}</span>
                     </div>
                 </div>
             </div>
-        </>
-    )
+
+            <div className={styles.line}></div>
+
+            <div className={styles.card_footer}>
+
+                {discount && (
+                    <div className={styles.discountBox}>
+                        %{discount}
+                    </div>
+                )}
+
+                <div className={styles.priceSection}>
+                    {course_cost ? (
+                    <>
+                        {discount ? (
+                            <>
+                                <span className={styles.oldPrice}>
+                                    {formatPrice(course_cost)} تومان
+                                </span>
+
+                                <span className={styles.newPrice}>
+                                    {formatPrice(calc_discount())} تومان
+                                </span>
+                            </>
+                        ) : (
+                            <span className={styles.newPrice}>
+                                {formatPrice(course_cost)} تومان
+                            </span>
+                        )}
+                    </>
+                ) : (
+                    <span className={styles.newPrice}>
+                        رایگان
+                    </span>
+                )}
+                </div>
+            </div>
+        </div>
+    );
 }

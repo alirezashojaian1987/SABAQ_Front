@@ -12,13 +12,13 @@ export default function Course_sidebar(){
             videos:[
                 {
                     id:1,
-                    title:"معرفی دوره",
+                    title:"معرفی درس",
                     duration:"09:11",
                 },
 
                 {
                     id:2,
-                    title:"نصب ابزار ها",
+                    title:"نصب ابزارها",
                     duration:"16:39"
                 }
             ]
@@ -52,7 +52,7 @@ export default function Course_sidebar(){
 
     return(
         <aside className={styles.sidebar}>
-            <h2>سرفصل های دوره</h2>
+            <h2>سرفصل های درس</h2>
             {chapters.map(chapter=>(
                 <div
                     key={chapter.id}

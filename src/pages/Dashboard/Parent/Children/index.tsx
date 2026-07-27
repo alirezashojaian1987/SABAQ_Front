@@ -2,36 +2,44 @@ import styles from "./Children.module.scss";
 import { NavLink } from "react-router-dom";
 import { FaUser } from "react-icons/fa";
 
-export default function Children(){
-    //Mock datas, will be removed later.
-    const children=[
-        {
-            id:1,
-            username:"Ali",
-            last_login:"1405/03/20",
-        },
+import { useEffect, useState } from "react";
+import Cookies from "js-cookie";
+import { getChildren } from "../../../../api/api.js";
+import type { Child } from "../../../../types/Child";
 
-        {
-            id:2,
-            username:"Mmd",
-            last_login:"1405/03/21",
-        }
-    ];
+export default function Children(){
+    const [children,setChildren]=useState<Child[]>([]);
+
+    useEffect(()=>{
+        const fetchChildren=async()=>{
+            try{
+                const token=Cookies.get("token");
+                if(!token) return;
+
+                const data=await getChildren(token);
+                setChildren(data);
+            }
+            catch(error){
+                console.log(error);
+            }
+        };
+        fetchChildren();
+    },[]);
 
     return(
         <div className={styles.children_page}>
             <section className={styles.header_section}>
-                <h2>فرزندان من</h2>
+                <h2>فرزند/فرزندان من</h2>
             </section>
 
             <section className={styles.children_grid}>
                 {children.map(child=>(
-                    <div className={styles.child_card} key={child.id}>
+                    <div className={styles.child_card} key={child.username}>
                         <div className={styles.child_user}>
                             <FaUser className={styles.user_icon}/>
-                            <h3>{child.username}</h3>
+                            <h3>{child.first_name}</h3>
                         </div>
-                        <p>اخرین بازدید: <span>{child.last_login}</span></p>
+                        <p>آخرین بازدید: <span>{child.last_login}</span></p>
                         <NavLink to="#" className={styles.stat_check}>مشاهده وضعیت</NavLink>
                     </div>
                 ))}

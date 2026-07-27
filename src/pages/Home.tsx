@@ -21,16 +21,16 @@ export default function Home() {
                     <div className={styles.top_section}>
                         <div className={styles.right}>
                             <h1>
-                                <span>سبق</span> بزرگترین پلتفرم آموزشی آنلاین
+                                <span>نردبان</span> مسیر مطمئن یادگیری آنلاین
                             </h1>
 
-                            <p>با سبق میتونی با خیال راحت برای فرزندانتون دوره تهیه کنید</p>
+                            <p>با نردبان بهترین درس‌های آنلاین را برای رشد و موفقیت فرزندان‌تان انتخاب کنید.</p>
 
                             <div className={styles.search_box}>
                                 <input
                                     className="pl-5"
                                     type="text" dir="rtl"
-                                    placeholder="اسم دوره مورد نظر خود را سرچ کنید"
+                                    placeholder="درس موردنظر خود را جست‌وجو کنید."
                                 />
                                 <button className="absolute left-3 top-[33%]">
                                     <svg xmlns="http://www.w3.org/2000/svg" width={20} height={20} fill="none"
@@ -210,7 +210,7 @@ export default function Home() {
                                       d="M7.5 6a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM3.751 20.105a8.25 8.25 0 0 1 16.498 0 .75.75 0 0 1-.437.695A18.683 18.683 0 0 1 12 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 0 1-.437-.695Z"
                                       clipRule="evenodd"/>
                             </svg>
-                            100+ استاد مجرب
+                            بیش از صد آموزگار باتجربه
                         </div>
 
                         <div className={styles.master}>
@@ -220,7 +220,7 @@ export default function Home() {
                                       d="M7.5 6a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM3.751 20.105a8.25 8.25 0 0 1 16.498 0 .75.75 0 0 1-.437.695A18.683 18.683 0 0 1 12 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 0 1-.437-.695Z"
                                       clipRule="evenodd"/>
                             </svg>
-                            100+ استاد مجرب
+                            بیش از صد آموزگار باتجربه
                         </div>
 
                         <div className={styles.master}>
@@ -230,7 +230,7 @@ export default function Home() {
                                       d="M7.5 6a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM3.751 20.105a8.25 8.25 0 0 1 16.498 0 .75.75 0 0 1-.437.695A18.683 18.683 0 0 1 12 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 0 1-.437-.695Z"
                                       clipRule="evenodd"/>
                             </svg>
-                            100+ استاد مجرب
+                            بیش از صد آموزگار باتجربه
                         </div>
 
                         <div className={styles.master}>
@@ -240,14 +240,14 @@ export default function Home() {
                                       d="M7.5 6a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM3.751 20.105a8.25 8.25 0 0 1 16.498 0 .75.75 0 0 1-.437.695A18.683 18.683 0 0 1 12 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 0 1-.437-.695Z"
                                       clipRule="evenodd"/>
                             </svg>
-                            100+ استاد مجرب
+                            بیش از صد آموزگار باتجربه
                         </div>
                     </div>
                 </div>
 
                 <div className={styles.courses}>
                     <div className={styles.popular_courses_category}>
-                        <h2>دسته بندی محبوب دوره ها</h2>
+                        <h2>محبوب ترین درس ها</h2>
                         <div className={styles.categories_grid}>
                             <div className={styles.cat_card}>
                                 <div className={styles.card_img}>
@@ -833,146 +833,158 @@ export default function Home() {
                 <div className={styles.discounted_courses}>
                     <div
                         className="w-full flex justify-between items-center bg-[#1566C6] rounded py-2 px-3">
-                        <h4 id={styles.discounted_header} className="text-white">دوره های تازه منتشر شده</h4>
+                        <h4 id={styles.discounted_header} className="text-white">درس های تازه منتشر شده</h4>
                         <a href="/"></a>
                     </div>
-                    <div className="flex gap-3 w-full overflow-x-auto">
+                    <div className="flex w-full gap-3 overflow-x-auto">
                         <Course_card
+                            id={1}
                             title="ریاضی"
+                            description="آموزش جامع از مقدمه تا پیشرفته"
                             teacher="رضا کیانی"
-                            time="12 ساعت"
+                            student_count={1268}
+                            time="۱۲ ساعت"
                             img_src=""
-                            old_cost="50,000"
-                            new_cost="20,000"
-                            offer="80%"
-                            page="/"
+                            course_cost={500000}
+                            discount={60}
+                            rate={4.8}
                         />
                         <Course_card
+                            id={1}
                             title="ریاضی"
+                            description="آموزش جامع از مقدمه تا پیشرفته"
                             teacher="رضا کیانی"
-                            time="12 ساعت"
+                            student_count={1268}
+                            time="۱۲ ساعت"
                             img_src=""
-                            old_cost="50,000"
-                            new_cost="20,000"
-                            offer="80%"
-                            page="/"
+                            course_cost={500000}
+                            discount={60}
+                            rate={4.8}
                         />
                         <Course_card
+                            id={1}
                             title="ریاضی"
+                            description="آموزش جامع از مقدمه تا پیشرفته"
                             teacher="رضا کیانی"
-                            time="12 ساعت"
+                            student_count={1268}
+                            time="۱۲ ساعت"
                             img_src=""
-                            old_cost="50,000"
-                            new_cost="20,000"
-                            offer="80%"
-                            page="/"
+                            course_cost={500000}
+                            discount={60}
+                            rate={4.8}
                         />
                         <Course_card
+                            id={1}
                             title="ریاضی"
+                            description="آموزش جامع از مقدمه تا پیشرفته"
                             teacher="رضا کیانی"
-                            time="12 ساعت"
+                            student_count={1268}
+                            time="۱۲ ساعت"
                             img_src=""
-                            old_cost="50,000"
-                            new_cost="20,000"
-                            offer="80%"
-                            page="/"
+                            course_cost={500000}
+                            discount={60}
+                            rate={4.8}
                         />
                         <Course_card
+                            id={1}
                             title="ریاضی"
+                            description="آموزش جامع از مقدمه تا پیشرفته"
                             teacher="رضا کیانی"
-                            time="12 ساعت"
+                            student_count={1268}
+                            time="۱۲ ساعت"
                             img_src=""
-                            old_cost="50,000"
-                            new_cost="20,000"
-                            offer="80%"
-                            page="/"
+                            course_cost={500000}
+                            discount={60}
+                            rate={4.8}
                         />
                         <Course_card
+                            id={1}
                             title="ریاضی"
+                            description="آموزش جامع از مقدمه تا پیشرفته"
                             teacher="رضا کیانی"
-                            time="12 ساعت"
+                            student_count={1268}
+                            time="۱۲ ساعت"
                             img_src=""
-                            old_cost="50,000"
-                            new_cost="20,000"
-                            offer="80%"
-                            page="/"
+                            course_cost={500000}
+                            discount={60}
+                            rate={4.8}
                         />
                     </div>
                 </div>
 
-                <div className="flex flex-col justify-center items-center py-4 px-5 mb-4 gap-5">
+                <div className="flex flex-col items-center justify-center gap-5 px-5 py-4 mb-4">
                     <div
                         className="w-full flex justify-between items-center bg-[#1566C6] rounded py-2 px-3">
-                        <h4 id={styles.discounted_header} className="text-white">نظرات والدین درباره سبق</h4>
+                        <h4 id={styles.discounted_header} className="text-white">دیدگاه‌های والدین در بارۀ نردبان</h4>
                     </div>
-                    <div className="w-full flex flex-row gap-3 overflow-x-auto">
-                        <div className="w-full flex justify-start items-center ">
+                    <div className="flex flex-row w-full gap-3 overflow-x-auto">
+                        <div className="flex items-center justify-start w-full ">
                             <div className={styles.opinion_container}>
                                 <h2>وحید مشتاقی</h2>
                                 <p>پدر علی و سعید</p>
                                 <div className={styles.line}></div>
                                 <div className={styles.opinion_txt_box}>
-                                    بسیار عالی، سپاسگزار از زحمات شما
+                                    بسیار عالی؛ از زحمات شما سپاسگزارم.
                                 </div>
                             </div>
                         </div>
-                        <div className="w-full flex justify-start items-center ">
+                        <div className="flex items-center justify-start w-full ">
                             <div className={styles.opinion_container}>
                                 <h2>وحید مشتاقی</h2>
                                 <p>پدر علی و سعید</p>
                                 <div className={styles.line}></div>
                                 <div className={styles.opinion_txt_box}>
-                                    بسیار عالی، سپاسگزار از زحمات شما
+                                    بسیار عالی؛ از زحمات شما سپاسگزارم.
                                 </div>
                             </div>
                         </div>
-                        <div className="w-full flex justify-start items-center ">
+                        <div className="flex items-center justify-start w-full ">
                             <div className={styles.opinion_container}>
                                 <h2>وحید مشتاقی</h2>
                                 <p>پدر علی و سعید</p>
                                 <div className={styles.line}></div>
                                 <div className={styles.opinion_txt_box}>
-                                    بسیار عالی، سپاسگزار از زحمات شما
+                                    بسیار عالی؛ از زحمات شما سپاسگزارم.
                                 </div>
                             </div>
                         </div>
-                        <div className="w-full flex justify-start items-center ">
+                        <div className="flex items-center justify-start w-full ">
                             <div className={styles.opinion_container}>
                                 <h2>وحید مشتاقی</h2>
                                 <p>پدر علی و سعید</p>
                                 <div className={styles.line}></div>
                                 <div className={styles.opinion_txt_box}>
-                                    بسیار عالی، سپاسگزار از زحمات شما
+                                    بسیار عالی؛ از زحمات شما سپاسگزارم.
                                 </div>
                             </div>
                         </div>
-                        <div className="w-full flex justify-start items-center ">
+                        <div className="flex items-center justify-start w-full ">
                             <div className={styles.opinion_container}>
                                 <h2>وحید مشتاقی</h2>
                                 <p>پدر علی و سعید</p>
                                 <div className={styles.line}></div>
                                 <div className={styles.opinion_txt_box}>
-                                    بسیار عالی، سپاسگزار از زحمات شما
+                                    بسیار عالی؛ از زحمات شما سپاسگزارم.
                                 </div>
                             </div>
                         </div>
-                        <div className="w-full flex justify-start items-center ">
+                        <div className="flex items-center justify-start w-full ">
                             <div className={styles.opinion_container}>
                                 <h2>وحید مشتاقی</h2>
                                 <p>پدر علی و سعید</p>
                                 <div className={styles.line}></div>
                                 <div className={styles.opinion_txt_box}>
-                                    بسیار عالی، سپاسگزار از زحمات شما
+                                    بسیار عالی؛ از زحمات شما سپاسگزارم.
                                 </div>
                             </div>
                         </div>
-                        <div className="w-full flex justify-start items-center ">
+                        <div className="flex items-center justify-start w-full ">
                             <div className={styles.opinion_container}>
                                 <h2>وحید مشتاقی</h2>
                                 <p>پدر علی و سعید</p>
                                 <div className={styles.line}></div>
                                 <div className={styles.opinion_txt_box}>
-                                    بسیار عالی، سپاسگزار از زحمات شما
+                                    بسیار عالی؛ از زحمات شما سپاسگزارم.
                                 </div>
                             </div>
                         </div>
@@ -983,10 +995,10 @@ export default function Home() {
                 <div className={styles.discounted_courses}>
                     <div
                         className="w-full flex justify-between items-center bg-[#1566C6] rounded py-2 px-3">
-                        <h4 id={styles.discounted_header} className="text-white">دوره هایی که قراره منتشر بشه</h4>
+                        <h4 id={styles.discounted_header} className="text-white">به‌زودی در نردبان...</h4>
                         <a href="/"></a>
                     </div>
-                    <div className="flex gap-3 w-full overflow-x-auto">
+                    <div className="flex w-full gap-3 overflow-x-auto">
                         <Course_card
                             title="ریاضی"
                             teacher="رضا کیانی"

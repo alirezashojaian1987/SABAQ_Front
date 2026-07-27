@@ -4,7 +4,7 @@ import { RouterProvider } from "react-router-dom";
 import { router } from "./routes/routes";
 import { AuthProvider } from "./Context/AuthContext";
 
-import "./index.css";
+import "./index.scss";
 import "./App.css";
 import ToastContainer from "./components/toast/toast-container";
 

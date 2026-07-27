@@ -22,7 +22,7 @@
     gap: 0.6rem;
 
     h2{
-        font-family: IRANSansWeb-Bold;
+        font-weight: 700;
         font-size: 1.7rem;
         margin: 0;
     }
@@ -31,7 +31,7 @@
         margin: 0;
         max-width: 34ch;
         line-height: 1.9;
-        font-family: IRANSansWeb-Light;
+        font-weight: 300;
     }
 }
 
@@ -42,7 +42,7 @@
 .section{
     h3{
         margin: 0 0 0.7rem;
-        font-family: IRANSansWeb-Bold;
+        font-weight:700;
         font-size: 1.05rem;
     }
 
@@ -58,7 +58,7 @@
     a{
         color: #e8f2ff;
         text-decoration: none;
-        font-family: IRANSansWeb-Light;
+        font-weight:300;
     }
 
     a:hover{
@@ -109,7 +109,7 @@
     p{
     margin: 0;
     color: #e8f2ff;
-    font-family: IRANSansWeb-Light;
+    font-weight:300;
     }
 }
 
@@ -121,7 +121,7 @@
     a{
         color: #fff;
         text-decoration: none;
-        font-family: IRANSansWeb-Light;
+        font-weight:300;
     }
 
     a:hover{

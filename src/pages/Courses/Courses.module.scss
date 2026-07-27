@@ -1,8 +1,132 @@
-.course_page{
+.Courses_page{
+    width:100%;
+    min-height: 100vh;
     background: #f8fafc;
-    padding:40px;
-    display: flex;
-    flex-direction: column;
-    gap:24px;
+    padding: 48px 0 80px;
 
+    .Hero{
+        width:min(1400px,92%);
+        margin: 0 auto 48px;
+        background: #232323;
+        border-radius: 28px;
+        padding: 70px 40px;
+        color:white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap:32px;
+
+        h1{
+            font-size: 40px;
+            font-weight: 800;
+        }
+
+        .courses_stats{
+            display: flex;
+            justify-content: center;
+            gap:22px;
+            flex-wrap: wrap;
+
+            .stat_card{
+                min-width:180px;
+                padding:18px 24px;
+                display:flex;
+                align-items:center;
+                gap:18px;
+                border-radius:18px;
+                background:rgba(255,255,255,.08);
+                backdrop-filter:blur(10px);
+                border:1px solid rgba(255,255,255,.08);
+
+                svg{
+                    font-size:34px;
+                    color:#38bdf8;
+                    flex-shrink:0;
+                }
+
+                h3{
+                    font-size:26px;
+                    font-weight:800;
+                    margin-bottom:4px;
+                }
+
+                span{
+                    color:#cbd5e1;
+                    font-size:14px;
+                }
+            }
+        }
+    }
+
+    .courses{
+        width:min(1400px,92%);
+        margin: auto;
+        display: grid;
+        grid-template-columns: 320px 1fr;
+        gap:32px;
+        align-items: start;
+
+        .courses_container{
+            display: grid;
+            grid-template-columns:repeat(3,1fr);
+
+            gap:28px;
+            align-content: start;
+        }
+    }
+}
+
+@media (max-width:1024px){
+    .Courses_page{
+        .courses{
+            grid-template-columns:260px 1fr;
+            gap:20px;
+        }
+    }
+}
+
+@media (max-width:850px){
+    .Courses_page{
+        .courses{
+            grid-template-columns:1fr;
+            .courses_container{
+                grid-template-columns:repeat(2,1fr);
+                justify-items:center;
+            }
+        }
+    }
+}
+
+@media (max-width:700px){
+    .Hero{
+
+        h1{
+            font-size:30px;
+        }
+
+        p{
+            font-size:14px;
+        }
+
+        .courses_stats{
+            width:100%;
+            flex-direction:column;
+        }
+
+        .stat_card{
+            width:100%;
+        }
+    }
+}
+
+@media (max-width:600px){
+    .Courses_page{
+        .courses{
+            .courses_container{
+                grid-template-columns:1fr;
+                justify-items:center;
+            }
+        }
+    }
 }

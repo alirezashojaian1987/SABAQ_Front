@@ -21,7 +21,7 @@ export default function Course_tabs(){
                         onClick={()=>setActiveTab("homework")}
                     >
                         <ClipboardList size={18}/>
-                        تمرینات
+                        تمرین‌ها
                     </button>
 
                     <button
@@ -37,7 +37,7 @@ export default function Course_tabs(){
                         onClick={()=>setActiveTab("comments")}
                     >
                         <MessageCircle size={18}/>
-                        نظرات
+                        دیدگاه‌ها
                     </button>
                 </div>
             </div>
@@ -45,12 +45,10 @@ export default function Course_tabs(){
             <div key={activeTab} className={styles.content}>
                 {activeTab==="desc" && (
                     <>
-                        <h2 className={styles.lesson_title}>معرفی دوره</h2>
+                        <h2 className={styles.lesson_title}>معرفی درس</h2>
 
                         <p className={styles.lesson_text}>
-                            در این جلسه با ساختار کلی دوره، نحوه انجام
-                            پروژه‌ها، مسیر یادگیری و ابزارهای مورد نیاز
-                            آشنا می‌شوید.
+                            در این جلسه، با ساختار کلی درس، شیوه انجام پروژه‌ها، مسیر یادگیری و ابزارهای موردنیاز آشنا می‌شوید.
                         </p>
 
                         <div className={styles.meta}>
@@ -63,7 +61,7 @@ export default function Course_tabs(){
                             </span>
 
                             <span className={styles.badge}>
-                                🎥 ویدیو HD
+                                🎥 ویدئوی با کیفیت
                             </span>
                         </div>
                     </>
@@ -104,7 +102,7 @@ export default function Course_tabs(){
                 {activeTab==="comments" &&(
                     <>
                         <h2 className={styles.lesson_title}>
-                            نظرات کاربران
+                           دیدگاه‌های کاربران
                         </h2>
 
                         <div className={styles.comment}>

@@ -27,7 +27,7 @@ type FooterProps={
 };
 
 export default function Footer({
-    brandName="سبق",
+    brandName="نردبان",
     brandDescription ="پلتفرم آموزشی آنلاین برای رشد مهارت‌های کودکان با همراهی والدین.",
     sections=[],
     socialLinks=[],

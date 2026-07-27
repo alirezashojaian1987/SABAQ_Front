@@ -1,11 +1,10 @@
 import styles from "./Dashboard.module.scss";
-import {IoTime} from "react-icons/io5";
-import childrenIcon from "../../assets/dashboard/children.png";
-import transactionIcon from "../../assets/dashboard/transaction.png";
-import timeIcon from "../../assets/dashboard/time.png";
+import childrenIcon from "../../../assets/dashboard/children.png";
+import transactionIcon from "../../../assets/dashboard/transaction.png";
+import timeIcon from "../../../assets/dashboard/time.png";
 
 
-export default function Dashboard_home() {
+export default function Parent_Dashboard_home() {
     return (
         <div className={styles.dashboard_home}>
             <section className={styles.stats_container}>
@@ -23,7 +22,7 @@ export default function Dashboard_home() {
                     <div className={styles.card_header}>
                         <img src={transactionIcon} alt="تراکنش" className={styles.transaction}/>
                         <div>
-                            <h3 className={styles.header_style}>تراکنش ها:</h3>
+                            <h3 className={styles.header_style}>سوابق مالی:</h3>
                             <span className={styles.header_desc}>0</span> {/*mock datas, will be removed later*/}
                         </div>
                     </div>
@@ -31,9 +30,9 @@ export default function Dashboard_home() {
 
                 <div className={styles.stat_card}>
                     <div className={styles.card_header}>
-                        <img src={timeIcon} alt="اخرین بازدید" className={styles.last_login}/>
+                        <img src={timeIcon} alt="آخرین بازدید" className={styles.last_login}/>
                         <div>
-                            <h3 className={styles.header_style}>آخرین لاگین:</h3>
+                            <h3 className={styles.header_style}>آخرین ورود:</h3>
                             <span className={styles.header_desc}>1405/01/01</span> {/*mock datas, will be removed later*/}
                         </div>
                     </div>
@@ -41,12 +40,12 @@ export default function Dashboard_home() {
             </section>
 
             <section className={styles.transactions_section}>
-                <h2>تراکنش ها</h2>
+                <h2>سوابق مالی</h2>
                 <table>
                     <thead>
                     <tr>
-                        <th>آیدی</th>
-                        <th>شماره تراکنش</th>
+                        <th>شناسه</th>
+                        <th>شماره پرداخت‌ها</th>
                         <th>تاریخ</th>
                         <th>مبلغ</th>
                         <th>وضعیت</th>
@@ -61,7 +60,7 @@ export default function Dashboard_home() {
                         <td>1400/01/01</td>
                         <td>24000</td>
                         <td>
-                            <span className={styles.pending}>در حال تایید</span>
+                            <span className={styles.pending}>در حال تأیید</span>
                         </td>
                     </tr>
                     </tbody>

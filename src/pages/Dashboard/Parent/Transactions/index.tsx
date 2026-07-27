@@ -38,7 +38,7 @@ export default function Transactions(){
     return(
         <div className={styles.transactions_section}>
             <div className={styles.Header}>
-                <h2>لیست تراکنش های من</h2>
+                <h2>فهرست سوابق مالی من</h2>
                 <div className={styles.header_actions}>
                     <select
                         value={statusFilter}
@@ -46,7 +46,7 @@ export default function Transactions(){
                         className={styles.filter_select}
                     >
                         <option value="all">همه</option>
-                        <option value="pending">در حال تایید</option>
+                        <option value="pending">در حال تأیید</option>
                         <option value="success">موفق</option>
                         <option value="failed">ناموفق</option>
                     </select>
@@ -66,8 +66,8 @@ export default function Transactions(){
                 <table>
                     <thead>
                         <tr>
-                            <th>آیدی</th>
-                            <th>شماره تراکنش</th>
+                            <th>شناسه</th>
+                            <th>شماره پرداخت‌ها</th>
                             <th>تاریخ</th>
                             <th>مبلغ</th>
                             <th>وضعیت</th>
@@ -86,7 +86,7 @@ export default function Transactions(){
                                     <span
                                         className={Tr.status==="pending" ? styles.pending : Tr.status==="success" ? styles.success : styles.failed}
                                     >
-                                        {Tr.status==="pending" ? "در حال تایید" : Tr.status==="success" ? "موفق" : "ناموفق"}
+                                        {Tr.status==="pending" ? "در حال تأیید" : Tr.status==="success" ? "موفق" : "ناموفق"}
                                     </span>
                                 </td>
                             </tr>

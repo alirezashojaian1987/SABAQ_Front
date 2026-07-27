@@ -1,7 +1,7 @@
 @use "/src/color_palletes.scss" as colors;
 
 .li_drop{
-  font-family: IRANSansWeb-Medium;
+  font-weight:500;
   font-size: 16px;
 }
 
@@ -31,7 +31,7 @@
 
   h1 {
     font-size: 50px;
-    font-family: IRANSansWeb-Bold;
+    font-weight:700;
 
     span {
       color: #1566C6;
@@ -41,7 +41,7 @@
   p {
     color: #555;
     font-size: 18px;
-    font-family: IRANSansWeb-Medium;
+    font-weight:500;
   }
 }
 
@@ -59,7 +59,7 @@
     outline: none;
     font-size: 15px;
     background: transparent;
-    font-family: IRANSansWeb-Light;
+    font-weight:300;
   }
 }
 
@@ -101,7 +101,7 @@
     gap: 8px;
     color: #555;
     font-size: 20px;
-    font-family: IRANSansWeb-Medium;
+    font-weight:500;
   }
 }
 
@@ -122,7 +122,7 @@
   h2 {
     font-size: 30px;
     margin-bottom: 50px;
-    font-family: IRANSansWeb-Bold;
+    font-weight:700;
   }
 }
 
@@ -145,7 +145,7 @@
   transition: 0.2s ease;
   padding: 10px;
   font-size: 18px;
-  font-family: IRANSansWeb-Medium;
+  font-weight:500;
 }
 
 .card_img {
@@ -166,7 +166,7 @@
 
   p {
     font-size: 18px;
-    font-family: IRANSansWeb-Bold;
+    font-weight:700;
     color: #555;
   }
 }
@@ -183,7 +183,7 @@
   border-radius: 30px;
   font-size: 16px;
   color: #1566C6;
-  font-family: IRANSansWeb-Bold;
+  font-weight:700;
   cursor: pointer;
   transition: 0.2s ease;
 }
@@ -206,7 +206,7 @@
 }
 
 #discounted_header {
-  font-family: IRANSansWeb-Bold;
+  font-weight:700;
   font-size: 25px;
 }
 
@@ -264,7 +264,7 @@ Footer {
 }
 
 .header_op {
-  font-family: IRANSansWeb-Bold;
+  font-weight:700;
   font-size: 30px;
 }
 

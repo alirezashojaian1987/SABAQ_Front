@@ -1,24 +1,31 @@
 @font-face {
-    font-family: IRANSansWeb;
-    src: url("./Fonts/IRANSansWeb.ttf");
+    font-family: "Vazirmatn";
+    src: url("./assets/fonts/Vazirmatn-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: IRANSansWeb-Bold;
-    src: url("./Fonts/IRANSansWeb_Bold.ttf");
+    font-family: "Vazirmatn";
+    src: url("./assets/fonts/Vazirmatn-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: IRANSansWeb-Light;
-    src: url("./Fonts/IRANSansWeb_Light.ttf");
+    font-family: "Vazirmatn";
+    src: url("./assets/fonts/Vazirmatn-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: IRANSansWeb-Medium;
-    src: url("./Fonts/IRANSansWeb_Medium.ttf");
-}
-
-@font-face {
-    font-family: IRANSansWeb-UltraLight;
-    src: url("./Fonts/IRANSansWeb_UltraLight.ttf");
+    font-family: "Vazirmatn";
+    src: url("./assets/fonts/Vazirmatn-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
 }

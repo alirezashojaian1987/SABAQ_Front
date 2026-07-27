@@ -1,4 +1,4 @@
-import Course_sidebar from "../Course_sidebar/Course_sidebar";
+import Course_sidebar from "../components/Course_sidebar/Course_sidebar";
 import styles from "./Course_layout.module.scss";
 import { Outlet } from "react-router-dom";
 

@@ -1,4 +1,4 @@
-export type Role="teacher" | "child" | "parent" | string;
+export type Role="teacher" | "child" | "parent" | "Admin" | string;
 
 export type User={
     username:string;
